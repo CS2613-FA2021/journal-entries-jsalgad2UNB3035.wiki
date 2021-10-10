@@ -1,6 +1,6 @@
 # Syntax & Semantics
 
-**From wikipedia, just putting all my research in the journal, will break it down later**
+**Info from Wikipedia. I'm compiling all my research in the journal and will break it down later into my own analysis**
 
 Case sensitivity
 JavaScript is case sensitive. It is common to start the name of a constructor with a capitalised letter, and the name of a function or variable with a lower-case letter.
