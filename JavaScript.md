@@ -37,7 +37,7 @@ var func = function() { .. } // declaration is hoisted only
 function func() { .. } // declaration and assignment are hoisted
 Block scoping can be produced by wrapping the entire block in a function and then executing it – this is known as the immediately-invoked function expression pattern – or by declaring the variable using the let keyword.
 
-Declaration and assignment[edit]
+Declaration and assignment
 Variables declared outside a scope are in global. If a variable is declared in a higher scope, it can be accessed by child scopes.
 
 When JavaScript tries to resolve an identifier, it looks in the local scope. If this identifier is not found, it looks in the next outer scope, and so on along the scope chain until it reaches the global scope where global variables reside. If it is still not found, JavaScript will raise a ReferenceError exception.
