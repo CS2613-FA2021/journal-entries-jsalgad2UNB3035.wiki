@@ -2,7 +2,7 @@
 
 ## [Python](https://github.com/CS2613-FA2021/journal-entries-jsalgad2UNB3035/wiki/Python)
 
-## [JavaScript] (https://github.com/CS2613-FA2021/journal-entries-jsalgad2UNB3035/wiki/JavaScript) 
+## [JavaScript](https://github.com/CS2613-FA2021/journal-entries-jsalgad2UNB3035/wiki/JavaScript) 
 
 ## Racket 
 
