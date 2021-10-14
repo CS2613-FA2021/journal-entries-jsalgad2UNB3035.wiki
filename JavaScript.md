@@ -46,6 +46,18 @@ Note that JavaScript's strict mode forbids the assignment of an undeclared varia
 
 # Supported Paradigms
 
+Javascript is a multi-paradigm programming language that includes functional, object-oriented, procedural, and prototypal programming.
+
+The most common and practical paradigms in javascript are Functional Programming and Object Oriented Programming which both when mastered, give developers the ability to write robust code in a way that may seem efficient to a specific program.
+
+## Functional Programming
+
+Functional programming AKA Declarative programming is a programming pattern centered around functions, it involves closures and lambdas to execute some certain task.
+
+## Object-Oriented Programming
+
+Object-oriented programming AKA Imperative programming by the name implies it's a pattern of programming using objects, it consists of classes objects and prototypes.
+
 # Data Structures and Libraries
 
 # Under-the-hood
