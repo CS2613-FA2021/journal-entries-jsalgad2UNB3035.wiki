@@ -54,9 +54,20 @@ The most common and practical paradigms in javascript are Functional Programming
 
 Functional programming AKA Declarative programming is a programming pattern centered around functions, it involves closures and lambdas to execute some certain task.
 
+### Characteristics
+* You declare what you want to happen, not how it’s done.
+* There are no loops or conditional statements (for a set-based language, like SQL, where you think of data in columns instead of in rows).
+* There are plenty of filters and operations on the data as a whole, but the data is often considered immutable values (not changeable).
+
 ## Object-Oriented Programming
 
 Object-oriented programming AKA Imperative programming by the name implies it's a pattern of programming using objects, it consists of classes objects and prototypes.
+
+### Characteristics
+
+* You specify exactly how to do something, not just the desired outcome.
+* Variables, pointers, and stored procedures are commonplace, and data is often considered mutable variables (changeable)
+* Inheritance is commonplace and typically used as an example of reusable, clean code that helps future developers
 
 # Data Structures and Libraries
 
