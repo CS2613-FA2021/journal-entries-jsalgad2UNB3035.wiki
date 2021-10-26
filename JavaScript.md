@@ -96,3 +96,17 @@ Graphs are the ultimate abstraction for many real-world problems. Some of the be
 Hash Table(also called a hash, hash map) is a data structure that stores the data in an associative manner using hashing. Hashing is the technique of mapping keys, values into the hash table by using a hash function. Here “key” is a searched string and the “value” is the data paired with that key. By using a good hash function, hashing can work well. In the hash table, the insertion and search operations are very fast irrespective of the size of the data. Hash tables are built using arrays.
 
 # Under-the-hood
+
+The JavaScript engine executes and compiles JavaScript into native machine code. Every major browser has developed its own JS engine: Google's Chrome uses V8, Safari uses JavaScriptCore, and Firefox  uses  SpiderMonkey.
+
+Javascript is single-threaded, which means it can execute one thing at a time.
+
+![](https://process.filestackapi.com/cache=expiry:max/dPc9oHBQ6WpAQjbrpvXA)
+
+When you open a browser this single thread is responsible for everything that happens on that webpage. Scrolling, clicking events and listening to other events in DOM. And if that execution is blocked browser will stop doing anything and it will freeze or will just go unresponsive. A simple code to do that is endless while loop or recursion that never exits. Any code after this won’t be executed as the rest of the code will become unreachable as it will never end and the browser will continue to process the eternal while loop.
+
+Thanks to modern browsers, not all open browser tabs rely on a single JavaScript thread. Instead, they use separate JavaScript threads per tab or per domain.
+
+
+
+
