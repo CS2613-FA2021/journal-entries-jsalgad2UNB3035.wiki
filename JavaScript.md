@@ -41,6 +41,29 @@ Functional programming AKA Declarative programming is a programming pattern cent
 
 Object-oriented programming AKA Imperative programming by the name implies it's a pattern of programming using objects, it consists of classes objects and prototypes.
 
+One way to create an object is by using braces as an expression:
+
+`let day1 = {`
+  `squirrel: false,`
+  `events: ["work", "touched tree", "pizza", "running"]`
+`};`
+`console.log(day1.squirrel);`
+`// → false`
+`console.log(day1.wolf);`
+`// → undefined`
+`day1.wolf = false;`
+`console.log(day1.wolf);`
+`// → false`
+
+Inside the braces, there is a list of properties separated by commas. Each property has a name followed by a colon and a value. When an object is written over multiple lines, indenting it like in the example helps with readability. Properties whose names aren’t valid binding names or valid numbers have to be quoted.
+
+`let descriptions = {`
+  `work: "Went to work",`
+  `"touched tree": "Touched a tree"`
+`};`
+
+This means that braces have two meanings in JavaScript. At the start of a statement, they start a block of statements. In any other position, they describe an object. Fortunately, it is rarely useful to start a statement with an object in braces, so the ambiguity between these two is not much of a problem.
+
 ### Characteristics
 
 * You specify exactly how to do something, not just the desired outcome.
@@ -88,6 +111,11 @@ When you open a browser this single thread is responsible for everything that ha
 
 Thanks to modern browsers, not all open browser tabs rely on a single JavaScript thread. Instead, they use separate JavaScript threads per tab or per domain.
 
-
-
-
+# Sources
+https://www.freecodecamp.org/news/implementing-a-linked-list-in-javascript/
+https://www.i-programmer.info/programming/javascript/1674-javascript-data-structures-stacks-queues-and-deques.html
+https://adrianmejia.com/data-structures-for-beginners-trees-binary-search-tree-tutorial/
+https://javascript.plainenglish.io
+https://www.javascript.com
+https://www.w3schools.com/js/
+https://eloquentjavascript.net
