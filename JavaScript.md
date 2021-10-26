@@ -37,6 +37,15 @@ Functional programming AKA Declarative programming is a programming pattern cent
 * There are no loops or conditional statements (for a set-based language, like SQL, where you think of data in columns instead of in rows).
 * There are plenty of filters and operations on the data as a whole, but the data is often considered immutable values (not changeable).
 
+### Benefits of Functional Programming
+
+#### It doesn’t have side effects and it’s immutable
+One of the killer benefits of using Functional Programming is its ability to not show any side-effects in the code. It reduces the likelihood that the code will introduce some bugs since it’s not going to mutate and the bug is easy to spot since it’s within the scope of the function. Once a variable has a value assigned to it, it is no longer subject to change. 
+
+#### It’s clean, straightforward, succinct
+Functional Programming has always been straightforward so it’s easy to spot some inconsistencies and debug some bugs in the function. In fact, constructing functions are cleaner and easier to maintain than constructing a class as in OOP since you need to think in terms of imperative/procedural patterns such as designing class hierarchies, encapsulation, inheritance, methods, polymorphism.
+However, being straightforward doesn’t mean it’s easier to adapt. 
+
 ## Object-Oriented Programming
 
 Object-oriented programming AKA Imperative programming by the name implies it's a pattern of programming using objects, it consists of classes objects and prototypes.
@@ -119,3 +128,4 @@ https://javascript.plainenglish.io
 https://www.javascript.com
 https://www.w3schools.com/js/
 https://eloquentjavascript.net
+https://blog.bitsrc.io/functional-programming-in-javascript-how-and-why-94e7a97343b
