@@ -4,6 +4,6 @@
 
 ## [JavaScript](https://github.com/CS2613-FA2021/journal-entries-jsalgad2UNB3035/wiki/JavaScript) 
 
-## [Racket] (https://github.com/CS2613-FA2021/journal-entries-jsalgad2UNB3035/wiki/Racket) 
+## [Racket](https://github.com/CS2613-FA2021/journal-entries-jsalgad2UNB3035/wiki/Racket) 
 
 ## Matlab/Octave
