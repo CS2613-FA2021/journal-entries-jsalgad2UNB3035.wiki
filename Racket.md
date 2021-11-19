@@ -60,3 +60,4 @@ For the third part of this assignment, we had to parse lists of XML values into 
 
 # Sources
 https://download.racket-lang.org/releases/8.2/doc/reference/syntax-model.html
+https://beautifulracket.com/explainer/data-structures.html
