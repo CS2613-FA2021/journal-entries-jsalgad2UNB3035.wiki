@@ -56,6 +56,8 @@ Hash tables can be both mutable and immutable. To create an immutable table, we 
 
 By default, a hash table uses equal? to compare keys. Hash tables that use the faster equality func­tions (eq? and eqv?) are also avail­able. If your keys are only symbols, you can use hasheq or make-hasheq; if your keys are only symbols or numbers, you can use hasheqv or make-hasheqv.
 
+For the third part of this assignment, we had to parse lists of XML values into numbers and do some calculations with them. To do this we had to research how to recurse through them, which was a bit confusing since I'm used to just iterating through list-like structures and leaving recursion for really niche problems. 
+
 # Under-the-hood
 
 # Sources
