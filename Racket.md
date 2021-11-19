@@ -41,6 +41,43 @@ We define the language we are using by using:
 
 # Data Structures and Libraries
 
+Racket’s data struc­tures have distinct char­ac­ter­is­tics that often recom­mend one over another for a partic­ular job:
+
+Hash tables, vectors, and struc­ture types are avail­able in mutable (meaning, internal values can be changed) and immutable vari­ants. As a rule, unless you need a mutable struc­ture, choose an immutable one, because Racket can better opti­mize immutable struc­tures for speed.
+
+### Pairs
+
+A pair holds two values. A pair is made with cons, and the values can be retrieved with car and cdr. If you’ve got exactly two values, great. If you’ve got more, look else­where.
+
+### Lists
+
+A list holds any number of values. Because lists are made from a sequence of linked pairs, they’re opti­mized for sequen­tial access, and thus are the char­ac­ter­istic data struc­tures used in iter­a­tion and recur­sion. Random access (with list-ref) is feasible with short lists. For long lists, random access can be slow, so a vector is the better option.
+
+### Vectors
+
+A vector is an array of values, indexed by loca­tion and opti­mized for random access. Though vectors come in immutable and mutable vari­ants, the length of a vector is always fixed. 
+
+
+A basic mutable vector can be made with vector. Values are retrieved with vector-ref, and changed with vector-set!:
+
+
+Vectors and lists can be mutu­ally converted with vector->list and list->vector.
+
+### Hash tables
+
+A hash table is a mapping of keys to values, which can them­selves be any data type. Hash values can be retrieved with hash-ref:
+
+By default, a hash table uses equal? to compare keys. Hash tables that use the faster equality func­tions (eq? and eqv?) are also avail­able. If your keys are only symbols, you can use hasheq or make-hasheq; if your keys are only symbols or numbers, you can use hasheqv or make-hasheqv.
+
+A vector is faster than a hash table, so if you can use sequen­tial inte­gers for keys, a vector is the better choice.
+
+
+### Asso­ci­a­tion lists
+
+The humble asso­ci­a­tion list is often over­looked for small jobs. It’s not a distinct data struc­ture, but rather a list where every element is a pair that holds a key and value (aka an asso­ci­a­tion).
+
+As lists, asso­ci­a­tion lists work with the usual list func­tions. They can also be used with assoc (and its vari­ants assv, assq, and assf) to find partic­ular element pairs. They can also be used in a hash-table-ish way with generic dictio­nary func­tions like dict-ref.
+
 # Under-the-hood
 
 # Sources
