@@ -58,6 +58,8 @@ Vector and lists can be converted to each other using vector->list & list->vecto
 A hash table is a mapping of keys to values. The values can be any data type and they can be retrieved with hash-ref. 
 Hash tables can be both mutable and immutable. To create an immutable table, we use hash, and to create a mutable one we use make-hash.
 
+By default, a hash table uses equal? to compare keys. Hash tables that use the faster equality func­tions (eq? and eqv?) are also avail­able. If your keys are only symbols, you can use hasheq or make-hasheq; if your keys are only symbols or numbers, you can use hasheqv or make-hasheqv.
+
 # Under-the-hood
 
 # Sources
