@@ -2,23 +2,14 @@
 
 The syntax of a Racket program is defined by a read pass that processes a character stream into a syntax object, and an expand pass that processes a syntax object to produce one that is fully parsed.
 
-The expand pass recursively processes a syntax object to produce a complete parse of the program. Binding information in a syntax object drives the expansion process, and when the expansion process encounters a binding form, it extends syntax objects for sub-expressions with new binding information.
-
 ### Syntax Objects
 
 A syntax object combines a simpler Racket value, such as a symbol or pair, with lexical information, source-location information, syntax properties, and tamper status. The lexical information of a syntax object comprises a set of scope sets, one for each phase level. In particular, an identifier is represented as a syntax object containing a symbol, and its lexical information can be combined with the global table of bindings to determine its binding (if any) at each phase level.
 
 For example, a car identifier might have lexical information that designates it as the car from the racket/base language (i.e., the built-in car). Similarly, a lambda identifier’s lexical information may indicate that it represents a procedure form. Some other identifier’s lexical information may indicate that it references a top-level variable.
 
-When a syntax object represents a more complex expression than an identifier or simple constant, its internal components can be extracted. Even for extracted identifiers, detailed information about binding is available mostly indirectly; two identifiers can be compared to determine whether they refer to the same binding (i.e., free-identifier=?), or whether the identifiers have the same scope set so that each identifier would bind the other if one were in a binding position and the other in an expression position (i.e., bound-identifier=?).
-
+When a syntax object represents a more complex expression than an identifier or simple constant, its internal components can be extracted. Even for extracted identifiers, detailed information about binding is available mostly indirectly; two identifiers can be compared to determine whether they refer to the same binding, or whether the identifiers have the same scope set so that each identifier would bind the other if one were in a binding position and the other in an expression position 
 The lexical information in a syntax object is independent of the rest of the syntax object, and it can be copied to a new syntax object in combination with an arbitrary other Racket value. Thus, identifier-binding information in a syntax object is predicated on the symbolic name of the identifier as well as the identifier’s lexical information; the same question with the same lexical information but different base value can produce a different answer.
-
-
-### Defining the language
-
-We define the language we are using by using:
-`#lang racket;`
 
 ### Commenting
 
@@ -57,6 +48,16 @@ By default, a hash table uses equal? to compare keys. Hash tables that use the f
 For the third part of this assignment, we had to parse lists of XML values into numbers and do some calculations with them. To do this we had to research how to recurse through them, which was a bit confusing since I'm used to just iterating through list-like structures and leaving recursion for really niche problems. 
 
 # Under-the-hood
+
+### Defining the language
+
+We define the language we are using by using:
+`#lang racket;`
+
+Every Racket source file begins with a #lang line, it spec­i­fies what language should be used to inter­pret the source code in the file.
+There can be only one #lang line per source file and it always is the first line of code.
+
+Under the hood, the #lang line works by discov­ering the reader for the language, which is a Racket func­tion. Racket passes all the source code after the #lang line to the reader func­tion, which returns code describing a module. Racket then replaces the source code with this new module code, and eval­u­a­tion continues from there.
 
 # Sources
 https://download.racket-lang.org/releases/8.2/doc/reference/syntax-model.html
