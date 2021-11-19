@@ -41,9 +41,7 @@ We define the language we are using by using:
 
 # Data Structures and Libraries
 
-Racket’s data struc­tures have distinct char­ac­ter­is­tics that often recom­mend one over another for a partic­ular job:
-
-Hash tables, vectors, and struc­ture types are avail­able in mutable (meaning, internal values can be changed) and immutable vari­ants. As a rule, unless you need a mutable struc­ture, choose an immutable one, because Racket can better opti­mize immutable struc­tures for speed.
+Racket’s data struc­tures have distinct char­ac­ter­is­tics that often recom­mend one over another for a partic­ular job. Hash tables, vectors, and struc­ture types are avail­able in mutable (meaning, internal values can be changed) and immutable vari­ants. As a rule, unless you need a mutable struc­ture, choose an immutable one, because Racket can better opti­mize immutable struc­tures for speed.
 
 ### Pairs
 
@@ -55,16 +53,12 @@ A list holds any number of values. Because lists are made from a sequence of lin
 
 ### Vectors
 
-A vector is an array of values, indexed by loca­tion and opti­mized for random access. Though vectors come in immutable and mutable vari­ants, the length of a vector is always fixed. 
+A vector is an array of values, indexed by loca­tion and opti­mized for random access. Though vectors come in immutable and mutable vari­ants, the length of a vector is always fixed. Values are retrieved with vector-ref, and changed with vector-set.
 
-
-A basic mutable vector can be made with vector. Values are retrieved with vector-ref, and changed with vector-set!:
-
-
 Vectors and lists can be mutu­ally converted with vector->list and list->vector.
 
 ### Hash tables
-
+
 A hash table is a mapping of keys to values, which can them­selves be any data type. Hash values can be retrieved with hash-ref:
 
 By default, a hash table uses equal? to compare keys. Hash tables that use the faster equality func­tions (eq? and eqv?) are also avail­able. If your keys are only symbols, you can use hasheq or make-hasheq; if your keys are only symbols or numbers, you can use hasheqv or make-hasheqv.
