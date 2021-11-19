@@ -19,6 +19,77 @@ The lexical information in a syntax object is independent of the rest of the syn
 
 3) S-expression (#;) comments discard the following expression, they can be useful to comment expressions when debugging
 
+### Equality
+
+`> (equal? 'yes 'no)`
+false
+
+`> (equal? (* 6 7) 42)`
+true
+
+`> (equal? 1 #t)`
+false
+
+`> (equal? 1 1.0)`
+true
+
+
+### Booleans
+
+`> (boolean? #f)`
+`#t`
+`> (boolean? #t)`
+`#t`
+`> (boolean? 'true)`
+`#f`
+
+`> (not #f)`
+`#t`
+`> (not #t)`
+`#f`
+
+Numbers
+
+`> (number? 1)`
+`#t`
+`> (number? 2+3i)`
+`#t`
+`> (number? "hello")`
+`#f`
+`> (number? +nan.0)`
+`#t`
+
+`> (real? 1)`
+`#t`
+`> (real? 2+3i)`
+`#f`
+`> (integer? 1)`
+`#t`
+`> (integer? 2.3)`
+`#f`
+
+`> (positive? -10)`
+`#f`
+`> (positive? 0.0)`
+`#f`
+`> (negative? -10)`
+
+Strings
+
+A string is a fixed-length array of characters. Two strings are equal? when they have the same length and contain the same sequence of characters.
+
+`> (string? "Apple")`
+`#t`
+`> (string? 'apple)`
+`#f`
+
+`> (string-length "Apple")`
+`5`
+`> (string-ref "Apple" 0)`
+`#\A`
+`> (string-upcase "abc!")`
+`"ABC!"`
+
 # Supported Paradigms
 
 Racket supports both OOP and functional programming. For this assignment, we focused on the language's functional side, which took me a minute to get used to, as I had never coded using that paradigm before. I think I still prefer OOP over functional programming, mainly because the object metaphor is so drilled into my head that I find it hard to switch modes now. 
