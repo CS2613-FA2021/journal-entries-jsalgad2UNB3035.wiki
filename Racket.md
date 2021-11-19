@@ -39,6 +39,8 @@ We define the language we are using by using:
 
 # Supported Paradigms
 
+Racket supports both OOP and functional programming. For this assignment, we focused on the language's functional side, which took me a minute to get used to, as I had never coded using that paradigm before. I think I still prefer OOP over functional programming, mainly because the object metaphor is so drilled into my head that I find it hard to switch modes now. 
+
 # Data Structures and Libraries
 
 Racket’s data struc­tures include Pairs, Lists, Hash tables, Vectors, and Struc­ture Types. These are avail­able in mutable (meaning, internal values can be changed) and immutable vari­ants. 
